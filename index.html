@@ -8,14 +8,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="estilos/estilos.css" />
 </head>
 <body>
 
   <!-- BARRA SUPERIOR DE ORGANIZACIÓN -->
   <div class="org-ribbon">
     <div class="container org-ribbon-inner">
-      <span>Una división discográfica de <strong>Kayrox Studio</strong></span>
+      <span>Una división discográfica propiedad de <strong>Kayrox Studio</strong></span>
       <span class="mono">dgprecords.kayrox.qzz.io</span>
     </div>
   </div>
@@ -23,24 +23,13 @@
   <!-- NAVBAR -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#inicio" class="brand">
-        <div class="brand-badge">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <circle cx="12" cy="12" r="3"></circle>
-            <path d="M12 2v3"></path>
-          </svg>
-        </div>
-        <div>
-          DGP RECORDS
-          <span class="sub">Propiedad de Kayrox Studio</span>
-        </div>
+      <a href="#inicio" class="brand" aria-label="DGP Records - Inicio">
+        <!-- Reemplaza "logo-dgp.png" por el nombre exacto de tu archivo de logotipo -->
+        <img src="recursos/logo-dgp.png" alt="Logo Oficial DGP Records" style="height: 44px; width: auto; display: block;" />
       </a>
 
       <nav class="nav-links" id="navLinks">
         <a href="#identidad">Identidad</a>
-        <a href="#artistas">Artistas</a>
-        <a href="#catalogo">Catálogo</a>
         <a href="#filosofia">Transparencia</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -66,8 +55,6 @@
     <!-- Menú móvil desplegable -->
     <div class="mobile-drawer hidden" id="mobileDrawer">
       <a href="#identidad">Identidad</a>
-      <a href="#artistas">Artistas</a>
-      <a href="#catalogo">Catálogo</a>
       <a href="#filosofia">Transparencia</a>
       <a href="#contacto">Contacto</a>
       <a href="portal.html" class="mobile-portal-link">Ir al Portal de Artistas</a>
@@ -91,11 +78,11 @@
       </p>
 
       <div class="hero-actions">
-        <a href="#catalogo" class="btn btn-primary">
-          Explorar Catálogo Oficial
-        </a>
-        <a href="#identidad" class="btn btn-tonal">
+        <a href="#identidad" class="btn btn-primary">
           Conocer el Sello
+        </a>
+        <a href="#filosofia" class="btn btn-tonal">
+          Pilares de Operación
         </a>
       </div>
 
@@ -158,71 +145,6 @@
       </div>
     </section>
 
-    <!-- ROSTER DE ARTISTAS -->
-    <section id="artistas" class="section container">
-      <div class="section-header">
-        <div>
-          <h2 class="section-title">Talento y Productores</h2>
-          <p class="section-subtitle">Artistas oficiales y colaboradores vinculados al catálogo de DGP Records.</p>
-        </div>
-      </div>
-
-      <div class="grid-3">
-        <article class="card">
-          <div class="artist-avatar">SF</div>
-          <div class="card-top-row">
-            <h3>Santi Flow</h3>
-            <span class="badge badge-success">Artista Oficial</span>
-          </div>
-          <p class="card-desc">
-            Intérprete y compositor urbano. Lanzamientos gestionados técnicamente bajo acuerdo de colaboración artística y respaldo de marca de DGP Records.
-          </p>
-          <div class="card-tag">Género: Urbano / Reggaetón / Fusiones</div>
-        </article>
-
-        <article class="card">
-          <div class="artist-avatar">EC</div>
-          <div class="card-top-row">
-            <h3>ECAPLAN10</h3>
-            <span class="badge badge-info">Productor &amp; Artista</span>
-          </div>
-          <p class="card-desc">
-            Productor musical, arreglista y fundador del sello dentro de Kayrox Studio. Enfocado en Electrocumbia, Dance, Urbano y producción sonora.
-          </p>
-          <div class="card-tag">Género: Electrocumbia / Dance / Urbano</div>
-        </article>
-
-        <article class="card">
-          <div class="artist-avatar">SP</div>
-          <div class="card-top-row">
-            <h3>SpectroIvr</h3>
-            <span class="badge badge-info">Colaborador</span>
-          </div>
-          <p class="card-desc">
-            Artista colaborador en producciones conjuntas y lanzamientos especiales dentro del catálogo independiente.
-          </p>
-          <div class="card-tag">Colaboración: "Estrellita Fugaz"</div>
-        </article>
-      </div>
-    </section>
-
-    <!-- CATÁLOGO DE LANZAMIENTOS -->
-    <section id="catalogo" class="section container">
-      <div class="section-header">
-        <div>
-          <h2 class="section-title">Catálogo Oficial</h2>
-          <p class="section-subtitle">Lanzamientos publicados y acreditados bajo el sello DGP Records.</p>
-        </div>
-        <div class="filter-group" id="catalogFilters">
-          <button class="filter-btn active" data-filter="todos">Todos</button>
-          <button class="filter-btn" data-filter="Santi Flow">Santi Flow</button>
-          <button class="filter-btn" data-filter="ECAPLAN10">ECAPLAN10</button>
-        </div>
-      </div>
-
-      <div class="grid-3" id="catalogGrid"></div>
-    </section>
-
     <!-- FILOSOFÍA DE TRANSPARENCIA -->
     <section id="filosofia" class="section container">
       <div class="section-header">
@@ -278,7 +200,7 @@
         <div>
           <span class="badge badge-info" style="margin-bottom:0.5rem;">Atención Institucional</span>
           <h2>Contacto Oficial — DGP Records</h2>
-          <p>Para consultas de catálogo, créditos, colaboraciones o soporte administrativo de Kayrox Studio.</p>
+          <p>Para consultas institucionales, créditos o soporte administrativo de Kayrox Studio.</p>
         </div>
         <div class="contact-actions">
           <div class="mono email-pill" id="officialEmailText">contacto.dgprecords@gmail.com</div>
@@ -310,6 +232,6 @@
   <!-- NOTIFICACIÓN TOAST -->
   <div id="toastContainer" class="toast-container"></div>
 
-  <script src="app.js"></script>
+  <script src="recursos/app.js"></script>
 </body>
 </html>
