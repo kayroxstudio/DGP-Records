@@ -3,19 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DGP Records — Sello Discográfico Independiente</title>
-  <meta name="description" content="DGP Records: Sello discográfico independiente, gestión digital de lanzamientos y portal de artistas." />
+  <title>DGP Records — Sello Discográfico Independiente | Kayrox Studio</title>
+  <meta name="description" content="DGP Records: Sello discográfico independiente propiedad de la organización Kayrox Studio. Gestión técnica digital, lanzamiento audiovisual y respaldo artístico." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilos/estilos.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <!-- BARRA SUPERIOR DE ORGANIZACIÓN -->
+  <div class="org-ribbon">
+    <div class="container org-ribbon-inner">
+      <span>Una división discográfica de <strong>Kayrox Studio</strong></span>
+      <span class="mono">dgprecords.kayrox.qzz.io</span>
+    </div>
+  </div>
 
   <!-- NAVBAR -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#" class="brand" id="navBrand">
+      <a href="#inicio" class="brand">
         <div class="brand-badge">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="10"></circle>
@@ -25,139 +33,202 @@
         </div>
         <div>
           DGP RECORDS
-          <span class="sub">Sello Discográfico Independiente</span>
+          <span class="sub">Propiedad de Kayrox Studio</span>
         </div>
       </a>
 
-      <nav class="nav-links" id="publicNavLinks">
+      <nav class="nav-links" id="navLinks">
+        <a href="#identidad">Identidad</a>
         <a href="#artistas">Artistas</a>
-        <a href="#lanzamientos">Lanzamientos</a>
-        <a href="#modelo">Transparencia</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#filosofia">Transparencia</a>
         <a href="#contacto">Contacto</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="btn btn-tonal btn-sm hidden" id="btnBackHome">
-          Volver al Inicio
-        </button>
-        <button class="btn btn-primary btn-sm" id="btnPortalToggle">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <a href="portal.html" class="btn btn-primary btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
             <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
           </svg>
           Portal de Artistas
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
         </button>
       </div>
     </div>
+
+    <!-- Menú móvil desplegable -->
+    <div class="mobile-drawer hidden" id="mobileDrawer">
+      <a href="#identidad">Identidad</a>
+      <a href="#artistas">Artistas</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#filosofia">Transparencia</a>
+      <a href="#contacto">Contacto</a>
+      <a href="portal.html" class="mobile-portal-link">Ir al Portal de Artistas</a>
+    </div>
   </header>
 
-  <!-- ==================== VISTA PÚBLICA ==================== -->
-  <main id="publicView">
+  <main id="inicio">
+    <!-- HERO PRINCIPAL -->
     <section class="hero container">
       <div class="pill-tag">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
           <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
         </svg>
-        Ecatepec &amp; Tecámac, Edo. Méx. • Ecosistema Kayrox
+        Sello Discográfico Independiente • Kayrox Studio
       </div>
-      <h1>Impulsando el sonido independiente con <span>transparencia total</span></h1>
+
+      <h1>Impulsando el sonido independiente bajo el respaldo de <span>Kayrox Studio</span></h1>
+
       <p>
-        Sello discográfico independiente enfocado en la gestión técnica de plataformas digitales, lanzamiento audiovisual en YouTube y respaldo de marca sin retención de regalías.
+        <strong>DGP Records</strong> es un sello discográfico independiente dedicado a la gestión técnica de plataformas digitales, lanzamientos audiovisuales en YouTube y desarrollo artístico con total transparencia financiera.
       </p>
+
       <div class="hero-actions">
-        <button class="btn btn-primary" id="heroEnterPortal">
-          Entrar al Panel de Artista
-        </button>
-        <a href="#lanzamientos" class="btn btn-tonal">
-          Explorar Catálogo
+        <a href="#catalogo" class="btn btn-primary">
+          Explorar Catálogo Oficial
+        </a>
+        <a href="#identidad" class="btn btn-tonal">
+          Conocer el Sello
         </a>
       </div>
 
+      <!-- Métricas Institucionales -->
       <div class="stats-grid">
         <div class="stat-card">
-          <div class="label">Comisión por Gestión</div>
-          <div class="value">$0 MXN</div>
+          <div class="label">Organización Matriz</div>
+          <div class="value">Kayrox Studio</div>
         </div>
         <div class="stat-card">
-          <div class="label">Propiedad de Autoría</div>
+          <div class="label">Retención de Regalías</div>
+          <div class="value">0% ($0 MXN)</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Propiedad Intelectual</div>
           <div class="value">100% Artista</div>
         </div>
         <div class="stat-card">
-          <div class="label">Distribución Digital</div>
-          <div class="value">Global</div>
-        </div>
-        <div class="stat-card">
-          <div class="label">Soporte YouTube OAC</div>
-          <div class="value">Activo</div>
+          <div class="label">Sede Operativa</div>
+          <div class="value">Edo. de México</div>
         </div>
       </div>
     </section>
 
-    <!-- Roster de Artistas -->
+    <!-- IDENTIDAD Y RESPALDO KAYROX STUDIO -->
+    <section id="identidad" class="section container">
+      <div class="identity-panel">
+        <div class="identity-content">
+          <span class="badge badge-info" style="margin-bottom: 0.9rem;">Estructura Institucional</span>
+          <h2>¿Qué es DGP Records?</h2>
+          <p>
+            <strong>DGP Records</strong> opera como la división musical y discográfica independiente propiedad de la organización <strong>Kayrox Studio</strong>. Nuestro propósito es brindar identidad de sello, infraestructura digital, administración técnica de perfiles de artista y publicación ordenada en plataformas de streaming y YouTube.
+          </p>
+          <p style="margin-top: 0.85rem;">
+            A diferencia de las disqueras tradicionales, operamos bajo un modelo de colaboración abierta y gratuita donde el artista conserva el control total de sus ingresos y derechos de autor, mientras <strong>Kayrox Studio</strong> respalda la tecnología, identidad visual y gestión operativa.
+          </p>
+        </div>
+        <div class="identity-box">
+          <div class="identity-row">
+            <span class="k">Sello Discográfico</span>
+            <span class="v">DGP Records</span>
+          </div>
+          <div class="identity-row">
+            <span class="k">Organización Propietaria</span>
+            <span class="v">Kayrox Studio</span>
+          </div>
+          <div class="identity-row">
+            <span class="k">Modelo de Colaboración</span>
+            <span class="v">No Exclusivo / Gratuito</span>
+          </div>
+          <div class="identity-row">
+            <span class="k">Gestión de Plataformas</span>
+            <span class="v">Spotify, Apple Music, YouTube OAC</span>
+          </div>
+          <div class="identity-row">
+            <span class="k">Ubicación</span>
+            <span class="v">Tecámac &amp; Ecatepec, Edo. Méx.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROSTER DE ARTISTAS -->
     <section id="artistas" class="section container">
       <div class="section-header">
         <div>
-          <h2 class="section-title">Talento y Colaboradores</h2>
-          <p class="section-subtitle">Artistas y productores que forman parte del catálogo y colaboraciones de DGP Records.</p>
+          <h2 class="section-title">Talento y Productores</h2>
+          <p class="section-subtitle">Artistas oficiales y colaboradores vinculados al catálogo de DGP Records.</p>
         </div>
       </div>
 
       <div class="grid-3">
-        <div class="card">
+        <article class="card">
           <div class="artist-avatar">SF</div>
           <div class="card-top-row">
             <h3>Santi Flow</h3>
             <span class="badge badge-success">Artista Oficial</span>
           </div>
           <p class="card-desc">
-            Intérprete y compositor urbano. Lanzamientos gestionados bajo acuerdo de colaboración artística y respaldo técnico de plataformas.
+            Intérprete y compositor urbano. Lanzamientos gestionados técnicamente bajo acuerdo de colaboración artística y respaldo de marca de DGP Records.
           </p>
           <div class="card-tag">Género: Urbano / Reggaetón / Fusiones</div>
-        </div>
+        </article>
 
-        <div class="card">
+        <article class="card">
           <div class="artist-avatar">EC</div>
           <div class="card-top-row">
             <h3>ECAPLAN10</h3>
             <span class="badge badge-info">Productor &amp; Artista</span>
           </div>
           <p class="card-desc">
-            Productor musical, arreglista y fundador del sello. Especializado en Electrocumbia, Dance, Urbano y diseño sonoro.
+            Productor musical, arreglista y fundador del sello dentro de Kayrox Studio. Enfocado en Electrocumbia, Dance, Urbano y producción sonora.
           </p>
           <div class="card-tag">Género: Electrocumbia / Dance / Urbano</div>
-        </div>
+        </article>
 
-        <div class="card">
+        <article class="card">
           <div class="artist-avatar">SP</div>
           <div class="card-top-row">
             <h3>SpectroIvr</h3>
             <span class="badge badge-info">Colaborador</span>
           </div>
           <p class="card-desc">
-            Artista invitado en producciones conjuntas y lanzamientos especiales dentro del catálogo independiente.
+            Artista colaborador en producciones conjuntas y lanzamientos especiales dentro del catálogo independiente.
           </p>
           <div class="card-tag">Colaboración: "Estrellita Fugaz"</div>
-        </div>
+        </article>
       </div>
     </section>
 
-    <!-- Lanzamientos Públicos (Renderizados desde app.js) -->
-    <section id="lanzamientos" class="section container">
+    <!-- CATÁLOGO DE LANZAMIENTOS -->
+    <section id="catalogo" class="section container">
       <div class="section-header">
         <div>
-          <h2 class="section-title">Lanzamientos del Catálogo</h2>
-          <p class="section-subtitle">Obras publicadas y gestionadas en plataformas digitales y YouTube.</p>
+          <h2 class="section-title">Catálogo Oficial</h2>
+          <p class="section-subtitle">Lanzamientos publicados y acreditados bajo el sello DGP Records.</p>
+        </div>
+        <div class="filter-group" id="catalogFilters">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="Santi Flow">Santi Flow</button>
+          <button class="filter-btn" data-filter="ECAPLAN10">ECAPLAN10</button>
         </div>
       </div>
-      <div class="grid-3" id="publicReleasesGrid"></div>
+
+      <div class="grid-3" id="catalogGrid"></div>
     </section>
 
-    <!-- Modelo de Transparencia -->
-    <section id="modelo" class="section container">
+    <!-- FILOSOFÍA DE TRANSPARENCIA -->
+    <section id="filosofia" class="section container">
       <div class="section-header">
         <div>
-          <h2 class="section-title">Filosofía DGP Records</h2>
-          <p class="section-subtitle">Un esquema diseñado para evitar malentendidos financieros y proteger al artista.</p>
+          <h2 class="section-title">Pilares de Operación</h2>
+          <p class="section-subtitle">Reglas claras establecidas por Kayrox Studio para proteger a cada artista.</p>
         </div>
       </div>
 
@@ -168,8 +239,10 @@
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
             </svg>
           </div>
-          <h3 style="margin-bottom:0.4rem;">Cero Retención de Dinero</h3>
-          <p class="card-desc">El sello no recauda ni administra ingresos. Cada obra se configura con reparto directo hacia el artista.</p>
+          <h3>Cero Administración Financiera</h3>
+          <p class="card-desc">
+            DGP Records no cobra comisiones ni administra regalías. Todos los ingresos en plataformas se configuran mediante reparto directo hacia el artista.
+          </p>
         </div>
 
         <div class="card">
@@ -178,8 +251,10 @@
               <polygon points="5 3 19 12 5 21 5 3"></polygon>
             </svg>
           </div>
-          <h3 style="margin-bottom:0.4rem;">Gestión YouTube &amp; OAC</h3>
-          <p class="card-desc">Publicación bajo instrucción expresa del artista y vinculación de Canal Oficial de Artista (O&amp;O a OAC).</p>
+          <h3>Gestión Técnica en YouTube</h3>
+          <p class="card-desc">
+            Configuración de perfiles oficiales, subida de lanzamientos en YouTube bajo instrucción expresa del artista y soporte para Canal Oficial de Artista (OAC).
+          </p>
         </div>
 
         <div class="card">
@@ -189,189 +264,52 @@
               <polyline points="14 2 14 8 20 8"></polyline>
             </svg>
           </div>
-          <h3 style="margin-bottom:0.4rem;">Acuerdos Claros y Libres</h3>
-          <p class="card-desc">Colaboración no exclusiva a título gratuito con libertad de salida y transferencia total de accesos.</p>
+          <h3>Acuerdos Libres y Transparentes</h3>
+          <p class="card-desc">
+            Contratos no exclusivos, hojas de reparto (Split Sheets) por cada lanzamiento y transferencia íntegra de accesos en cualquier momento.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Contacto -->
+    <!-- CONTACTO OFICIAL -->
     <section id="contacto" class="section container">
-      <div class="dash-banner">
+      <div class="contact-banner">
         <div>
-          <h2 style="font-size:1.4rem; margin-bottom:0.35rem;">Contacto Oficial del Sello</h2>
-          <p style="color:var(--text-muted); font-size:0.92rem;">Para consultas de catálogo, créditos, colaboraciones o soporte a artistas.</p>
+          <span class="badge badge-info" style="margin-bottom:0.5rem;">Atención Institucional</span>
+          <h2>Contacto Oficial — DGP Records</h2>
+          <p>Para consultas de catálogo, créditos, colaboraciones o soporte administrativo de Kayrox Studio.</p>
         </div>
-        <div class="mono" style="background:var(--bg-surface-2); padding:0.75rem 1.1rem; border-radius:var(--radius-sm); border:1px solid var(--border);">
-          contacto.dgprecords@gmail.com
+        <div class="contact-actions">
+          <div class="mono email-pill" id="officialEmailText">contacto.dgprecords@gmail.com</div>
+          <button class="btn btn-primary btn-sm" id="btnCopyEmail">Copiar Correo</button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ==================== PORTAL DE ARTISTAS ==================== -->
-  <section id="portalView" class="portal-wrapper container hidden">
-    
-    <!-- Pantalla de Acceso -->
-    <div id="loginSection" class="login-box">
-      <div style="text-align:center; margin-bottom:1.5rem;">
-        <div class="brand-badge" style="margin:0 auto 1rem;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
-          </svg>
-        </div>
-        <h2 style="font-size:1.45rem; font-weight:800;">Portal de Administración</h2>
-        <p style="color:var(--text-muted); font-size:0.88rem; margin-top:0.25rem;">
-          Ingresa con tu correo registrado para gestionar lanzamientos y documentos.
-        </p>
-      </div>
-
-      <form id="loginForm">
-        <div class="form-group">
-          <label for="loginEmail">Correo Electrónico</label>
-          <input type="email" id="loginEmail" class="form-control" placeholder="ej. santiflow860@gmail.com" required />
-        </div>
-        <div class="form-group">
-          <label for="loginPin">Código de Acceso</label>
-          <input type="password" id="loginPin" class="form-control" placeholder="••••••" required />
-        </div>
-        <button type="submit" class="btn btn-primary" style="width:100%; margin-top:0.5rem;">
-          Iniciar Sesión
-        </button>
-      </form>
-
-      <div class="quick-access">
-        <span style="font-size:0.78rem; color:var(--text-muted); display:block; margin-bottom:0.5rem;">Accesos rápidos de demostración:</span>
-        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-tonal btn-sm" id="quickArtistBtn">Entrar como Santi Flow</button>
-          <button type="button" class="btn btn-tonal btn-sm" id="quickAdminBtn">Entrar como Admin DGP</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Dashboard Logueado -->
-    <div id="dashboardSection" class="hidden">
-      <div class="dash-banner">
-        <div>
-          <div style="display:flex; align-items:center; gap:0.65rem; margin-bottom:0.35rem;">
-            <h2 id="dashUserName" style="font-size:1.45rem; font-weight:800;">Santi Flow</h2>
-            <span id="dashUserRoleBadge" class="badge badge-success">Artista Oficial</span>
-          </div>
-          <p id="dashUserMeta" style="color:var(--text-muted); font-size:0.88rem;">
-            Sello: DGP Records • Modalidad: No Exclusiva (0% Comisión)
-          </p>
-        </div>
-        <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
-          <button class="btn btn-primary btn-sm" id="btnOpenNewRelease">
-            + Solicitar Subida / Lanzamiento
-          </button>
-          <button class="btn btn-tonal btn-sm" id="btnLogout">
-            Cerrar Sesión
-          </button>
-        </div>
-      </div>
-
-      <!-- Tarjetas de Estatus Técnico -->
-      <div class="stats-grid" style="margin-top:0;">
-        <div class="stat-card">
-          <div class="label">Canal YouTube (O&amp;O → OAC)</div>
-          <div style="display:flex; align-items:center; justify-content:space-between; margin-top:0.4rem;">
-            <span id="oacStatusText" style="font-weight:700; font-size:1.05rem;">En Proceso de Vinculación</span>
-            <button class="btn btn-tonal btn-sm hidden" id="btnToggleOac">Cambiar</button>
-          </div>
-        </div>
-        <div class="stat-card">
-          <div class="label">Acuerdo de Colaboración</div>
-          <div style="font-weight:700; font-size:1.05rem; margin-top:0.4rem; color:#34d399;">Vigente • No Exclusivo</div>
-        </div>
-        <div class="stat-card">
-          <div class="label">Reparto de Regalías (Splits)</div>
-          <div style="font-weight:700; font-size:1.05rem; margin-top:0.4rem;">Directo al Artista (100%)</div>
-        </div>
-      </div>
-
-      <!-- Tabla de Lanzamientos -->
-      <div class="section-header" style="margin-bottom:1rem;">
-        <div>
-          <h3 style="font-size:1.25rem; font-weight:700;">Gestión de Lanzamientos y Moderación</h3>
-          <p class="section-subtitle">Seguimiento en RouteNote, plataformas de streaming y publicaciones en YouTube.</p>
-        </div>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Título</th>
-              <th>Artistas / Créditos</th>
-              <th>Fecha Objetivo</th>
-              <th>Plataforma</th>
-              <th>Estatus</th>
-              <th>Acciones</th>
-            </tr>
-          </thead>
-          <tbody id="releasesTableBody"></tbody>
-        </table>
-      </div>
-
-      <!-- Bóveda Documental -->
-      <div class="section-header" style="margin-top:2.5rem; margin-bottom:1rem;">
-        <div>
-          <h3 style="font-size:1.25rem; font-weight:700;">Bóveda Documental &amp; Split Sheets</h3>
-          <p class="section-subtitle">Respaldo legal de acuerdos y hojas de reparto por obra.</p>
-        </div>
-      </div>
-
-      <div class="grid-3">
-        <div class="card">
-          <span class="badge badge-info" style="margin-bottom:0.65rem;">Contrato Marco</span>
-          <h4 style="margin-bottom:0.35rem;">Acuerdo de Colaboración Artística</h4>
-          <p class="card-desc">Modalidad No Exclusiva, a título gratuito y sin administración financiera por parte del sello.</p>
-          <button class="btn btn-tonal btn-sm" data-doc="contrato">Ver Resumen Legal</button>
-        </div>
-        <div class="card">
-          <span class="badge badge-success" style="margin-bottom:0.65rem;">Split Sheet</span>
-          <h4 style="margin-bottom:0.35rem;">Ya No Vuelvo — Hoja de Reparto</h4>
-          <p class="card-desc">Santi Flow (Letra/Voz) &amp; ECAPLAN10 (Producción). Reparto configurado directo en distribuidora.</p>
-          <button class="btn btn-tonal btn-sm" data-doc="split1">Ver Detalle</button>
-        </div>
-        <div class="card">
-          <span class="badge badge-success" style="margin-bottom:0.65rem;">Split Sheet</span>
-          <h4 style="margin-bottom:0.35rem;">Cosita Linda — Hoja de Reparto</h4>
-          <p class="card-desc">Santi Flow &amp; ECAPLAN10. Crédito oficial de sello: DGP Records.</p>
-          <button class="btn btn-tonal btn-sm" data-doc="split2">Ver Detalle</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- FOOTER -->
   <footer>
-    <div class="container footer-flex">
+    <div class="container footer-grid">
       <div>
-        <strong>DGP Records</strong> — Sello Discográfico Independiente • Tecámac &amp; Ecatepec, Estado de México.
+        <strong style="color:var(--text-main); font-size:1rem;">DGP RECORDS</strong>
+        <p style="margin-top:0.35rem;">
+          Sello discográfico independiente propiedad de la organización <strong>Kayrox Studio</strong>.
+        </p>
+        <p style="margin-top:0.2rem; font-size:0.8rem;">
+          Tecámac &amp; Ecatepec de Morelos, Estado de México.
+        </p>
       </div>
-      <div class="mono">
-        dgprecords.kayrox.qzz.io
+      <div style="text-align:right;">
+        <div class="mono" style="color:var(--text-main);">dgprecords.kayrox.qzz.io</div>
+        <div style="margin-top:0.35rem; font-size:0.8rem;">© 2026 Kayrox Studio. Todos los derechos reservados.</div>
       </div>
     </div>
   </footer>
 
-  <!-- MODAL PARA NUEVO LANZAMIENTO / DETALLES -->
-  <div id="appModal" class="modal-backdrop hidden">
-    <div class="modal-card">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.1rem;">
-        <h3 id="modalTitle" style="font-size:1.2rem; font-weight:700;">Título</h3>
-        <button id="btnCloseModal" style="color:var(--text-muted); font-size:1.3rem;">&times;</button>
-      </div>
-      <div id="modalBody"></div>
-    </div>
-  </div>
-
-  <!-- CONTENEDOR DE NOTIFICACIONES TOAST -->
+  <!-- NOTIFICACIÓN TOAST -->
   <div id="toastContainer" class="toast-container"></div>
 
-  <script src="recursos/app.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
